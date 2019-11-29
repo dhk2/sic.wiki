@@ -1,3 +1,6 @@
+**Days to keep feed entries:**
+Number of days to keep active feed entries for, won't search farther back than this when fetching videos, and when videos age out they are removed from the feed
+
 **Mute errors:** 
 hides pop messages for various error states. personally I find it usable to remind me to turn cellular back on when wandering too far from wifi, but could annoy others
 
@@ -43,7 +46,7 @@ https://www.videolan.org/
 **Import Subscriptions:**
 This will import the currently subscribed channels from Youtube into the sic's subscribed channels. The window the opens up is the google login window in a webview. The account and credentials are never touched by the app. The Google login process is cleaner than bitchutes, and you can use the next or go button on the keyboard. While initially importing the channels they will start showing up in the feed, but may be missing playback options and some data until the importing finishes and the channels/videos can be updated. While importing the channels it makes an effort to find those that are also on bitchute and automatically link the bitchute information to the channel.
 
-*Video player:**
+**Video player:**
 Chooses the default when a video is selected.
 
 * Youtube: opens the video in youtube's app
