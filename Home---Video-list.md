@@ -10,5 +10,5 @@ Pulling down will force all channels to refresh, and may take a bit depending on
 
 The icon in the upper left indicates if the video is from Youtube, Bitchute, or avaible on both.
 
-The icons along the bottom are the views, and upvotes and downvotes that could be determined from the hosting service. there should be a floppy icon if a local copy of the file is available.
+The icons along the bottom are the views, and upvotes and downvotes that could be determined from the hosting service. A locally downloaded version of the video is indicated by a floppy disk icon.
 
