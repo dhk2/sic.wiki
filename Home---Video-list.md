@@ -2,7 +2,7 @@ The home page lists the subscribed videos in chronological order. in the future 
 
 Pressing on a video will cause the default action for that channel type to take place
 
-Long pressing on a video will bring up the video properties
+Long pressing on a video will bring up the [Video Properties](https://github.com/dhk2/sic/wiki/Video-Properties)
 
 Pressing the home button will refresh the view with any background updates that have happened to the feed since it was opened
 
